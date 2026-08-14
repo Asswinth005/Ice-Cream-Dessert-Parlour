@@ -20,19 +20,19 @@
             theme: {
                 extend: {
                     colors: {
-                        blush: '#F9A8D4',
-                        caramel: '#D97706',
-                        cream: '#FDF2F8',
-                        berry: '#7C3AED',
-                        scoop: '#FCD34D',
-                        parlour: '#FDF2F8',
+                        blush: '#FF65A3',
+                        caramel: '#FF9800',
+                        cream: '#FFF5F8',
+                        berry: '#E91E63',
+                        scoop: '#FFD54F',
+                        parlour: '#FFF2F6',
                     },
                     fontFamily: {
                         'display': ['"Poppins"', 'system-ui', 'sans-serif'],
                         'body': ['"Inter"', 'system-ui', 'sans-serif'],
                     },
                     backgroundImage: {
-                        'sweet-pattern': 'radial-gradient(circle at 20% 30%, rgba(249, 168, 212, 0.12) 0%, transparent 60%)',
+                        'sweet-pattern': 'radial-gradient(circle at 20% 30%, rgba(255, 101, 163, 0.12) 0%, transparent 60%)',
                     },
                     animation: {
                         'spin-slow': 'spinSlow 10s linear infinite',
@@ -78,7 +78,7 @@
 
     <style>
         body {
-            background-color: #FDF2F8;
+            background-color: #FFF5F8;
             font-family: 'Inter', system-ui, sans-serif;
             color: #4B2E2A;
             line-height: 1.6;
@@ -86,12 +86,12 @@
 
         .dark body {
             background-color: #1A1418;
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
 
         /* Dark mode fallback text contrast overrides */
         .dark .text-\[\#4B2E2A\] {
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
         .dark .text-dusk {
             color: #9CA3AF;
@@ -108,45 +108,45 @@
             height: 42px;
             border-radius: 12px;
             background: white;
-            color: #F9A8D4;
+            color: #FF65A3;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             cursor: pointer;
             transition: all 0.2s ease;
-            border: 1px solid rgba(249, 168, 212, 0.2);
+            border: 1px solid rgba(255, 101, 163, 0.2);
             font-size: 1.1rem;
         }
 
         .dark .toggle-btn {
             background: #241E22;
-            color: #F9A8D4;
-            border-color: rgba(249, 168, 212, 0.3);
+            color: #FF65A3;
+            border-color: rgba(255, 101, 163, 0.3);
         }
 
         .toggle-btn:hover {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
         }
 
         .dark .toggle-btn:hover {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #1A1418;
         }
 
         .toggle-btn.active {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
         }
 
         .dark .toggle-btn.active {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #1A1418;
         }
 
         /* Button styles */
         .btn-primary {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
             padding: 0.85rem 2rem;
             font-family: 'Poppins', sans-serif;
@@ -156,19 +156,19 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            box-shadow: 0 4px 12px rgba(249, 168, 212, 0.35);
+            box-shadow: 0 4px 12px rgba(255, 101, 163, 0.35);
         }
 
         .btn-primary:hover {
             background: #F472B6;
             transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(249, 168, 212, 0.45);
+            box-shadow: 0 8px 20px rgba(255, 101, 163, 0.45);
         }
 
         .btn-secondary {
-            border: 1.5px solid #F9A8D4;
+            border: 1.5px solid #FF65A3;
             background: transparent;
-            color: #F9A8D4;
+            color: #FF65A3;
             padding: 0.8rem 1.8rem;
             border-radius: 50px;
             font-family: 'Poppins', sans-serif;
@@ -180,11 +180,11 @@
         }
 
         .dark .btn-secondary {
-            color: #F9A8D4;
+            color: #FF65A3;
         }
 
         .btn-secondary:hover {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
             transform: translateY(-2px);
         }
@@ -193,7 +193,7 @@
         .scoop-line {
             width: 70px;
             height: 3px;
-            background: #F9A8D4;
+            background: #FF65A3;
             margin: 1rem auto;
             border-radius: 3px;
         }

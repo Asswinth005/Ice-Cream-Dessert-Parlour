@@ -18,19 +18,19 @@
             theme: {
                 extend: {
                     colors: {
-                        blush: '#F9A8D4',
-                        caramel: '#D97706',
-                        cream: '#FDF2F8',
-                        berry: '#7C3AED',
-                        scoop: '#FCD34D',
-                        parlour: '#FDF2F8',
+                        blush: '#FF65A3',
+                        caramel: '#FF9800',
+                        cream: '#FFF5F8',
+                        berry: '#E91E63',
+                        scoop: '#FFD54F',
+                        parlour: '#FFF2F6',
                     },
                     fontFamily: {
                         'display': ['"Poppins"', 'system-ui', 'sans-serif'],
                         'body': ['"Inter"', 'system-ui', 'sans-serif'],
                     },
                     backgroundImage: {
-                        'sweet-pattern': 'radial-gradient(circle at 20% 30%, rgba(249, 168, 212, 0.12) 0%, transparent 60%)',
+                        'sweet-pattern': 'radial-gradient(circle at 20% 30%, rgba(255, 101, 163, 0.12) 0%, transparent 60%)',
                     },
                     animation: {
                         'fade-in': 'fadeIn 0.3s ease-out',
@@ -68,7 +68,7 @@
         }
 
         body {
-            background-color: #FDF2F8;
+            background-color: #FFF5F8;
             color: #4B2E2A;
             display: flex;
             flex-direction: column;
@@ -80,12 +80,12 @@
 
         .dark body {
             background-color: #1A1418;
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
 
         /* Dark mode fallback text contrast overrides */
         .dark .text-\[\#4B2E2A\] {
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
         .dark .text-dusk {
             color: #9CA3AF;
@@ -114,36 +114,36 @@
             align-items: center;
             justify-content: center;
             background: white;
-            color: #F9A8D4;
+            color: #FF65A3;
             transition: all 0.2s ease;
-            border: 1px solid rgba(249, 168, 212, 0.2);
+            border: 1px solid rgba(255, 101, 163, 0.2);
             cursor: pointer;
             font-size: 0.9rem;
         }
 
         .dark .toggle-btn {
             background: #1E1E1E;
-            color: #F9A8D4;
-            border-color: rgba(249, 168, 212, 0.3);
+            color: #FF65A3;
+            border-color: rgba(255, 101, 163, 0.3);
         }
 
         .toggle-btn:hover {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
         }
 
         .dark .toggle-btn:hover {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #1A1418;
         }
 
         .toggle-btn.active {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
         }
 
         .dark .toggle-btn.active {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #1A1418;
         }
 
@@ -152,8 +152,8 @@
             background: white;
             border-radius: 36px;
             padding: 1.8rem 2rem;
-            box-shadow: 0 20px 45px rgba(249, 168, 212, 0.12);
-            border: 1px solid rgba(249, 168, 212, 0.2);
+            box-shadow: 0 20px 45px rgba(255, 101, 163, 0.12);
+            border: 1px solid rgba(255, 101, 163, 0.2);
             width: 100%;
             max-width: 460px;
             margin: 0 auto;
@@ -162,7 +162,7 @@
 
         .dark .signup-card {
             background: #241E22;
-            border-color: rgba(249, 168, 212, 0.3);
+            border-color: rgba(255, 101, 163, 0.3);
             box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
         }
 
@@ -181,18 +181,18 @@
         .dark .signup-input {
             background: #1A1418;
             border-color: #4A485C;
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
 
         .signup-input:focus {
             outline: none;
-            border-color: #F9A8D4;
-            box-shadow: 0 0 0 3px rgba(249, 168, 212, 0.2);
+            border-color: #FF65A3;
+            box-shadow: 0 0 0 3px rgba(255, 101, 163, 0.2);
         }
 
         .dark .signup-input:focus {
-            border-color: #F9A8D4;
-            box-shadow: 0 0 0 3px rgba(249, 168, 212, 0.25);
+            border-color: #FF65A3;
+            box-shadow: 0 0 0 3px rgba(255, 101, 163, 0.25);
         }
 
         /* password wrapper for eye icon */
@@ -211,7 +211,7 @@
             top: 50%;
             transform: translateY(-50%);
             cursor: pointer;
-            color: #F9A8D4;
+            color: #FF65A3;
             font-size: 0.95rem;
             transition: color 0.2s;
             background: transparent;
@@ -223,7 +223,7 @@
         }
 
         .dark .toggle-password {
-            color: #F9A8D4;
+            color: #FF65A3;
         }
 
         .toggle-password:hover {
@@ -247,7 +247,7 @@
 
         /* primary button */
         .scoop-btn {
-            background: #F9A8D4;
+            background: #FF65A3;
             color: #4B2E2A;
             font-weight: 600;
             padding: 0.8rem 1.5rem;
@@ -264,7 +264,7 @@
 
         .scoop-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 8px 20px rgba(249, 168, 212, 0.35);
+            box-shadow: 0 8px 20px rgba(255, 101, 163, 0.35);
             background: #F472B6;
         }
 
@@ -297,24 +297,24 @@
         .dark .social-btn {
             background: #1A1418;
             border-color: #4A485C;
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
 
         .social-btn:hover {
-            background: #FDF2F8;
-            border-color: #F9A8D4;
+            background: #FFF5F8;
+            border-color: #FF65A3;
             transform: translateY(-2px);
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
         }
 
         .dark .social-btn:hover {
             background: #4A485C;
-            border-color: #F9A8D4;
+            border-color: #FF65A3;
         }
 
         .social-btn i {
             font-size: 1.1rem;
-            color: #F9A8D4;
+            color: #FF65A3;
         }
 
         /* RTL adjustments */
@@ -350,7 +350,7 @@
         .container-tight {
             max-width: 480px;
             width: 100%;
-            padding: 0 1.2rem;
+            padding: 0 1.5rem;
         }
 
         /* center logo container */
@@ -363,7 +363,7 @@
         }
 
         .brand-logo {
-            background: #F9A8D4;
+            background: #FF65A3;
             width: 36px;
             height: 36px;
             border-radius: 11px;
@@ -371,7 +371,7 @@
             align-items: center;
             justify-content: center;
             margin-bottom: 0;
-            box-shadow: 0 4px 10px rgba(249, 168, 212, 0.2);
+            box-shadow: 0 4px 10px rgba(255, 101, 163, 0.2);
             transition: all 0.3s ease;
         }
 
@@ -395,7 +395,7 @@
         }
 
         .dark .welcome-title {
-            color: #FDF2F8;
+            color: #FFF5F8;
         }
 
         .welcome-subtitle {
@@ -420,7 +420,7 @@
         }
 
         .terms-link {
-            color: #F9A8D4;
+            color: #FF65A3;
             font-weight: 500;
             text-decoration: none;
         }
